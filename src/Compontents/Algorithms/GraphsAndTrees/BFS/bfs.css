@@ -1,0 +1,54 @@
+.main {
+  display: flex;
+  height: 100vh;
+}
+
+.left {
+  width: 30%;
+  padding: 1rem;
+  background: #f9f9f9;
+  overflow-y: auto;
+  border-right: 1px solid #ddd;
+}
+
+.right {
+  width: 70%;
+  height: 100%;
+  position: relative;
+}
+
+.inputfields input {
+  margin: 5px 0;
+  width: 90%;
+  padding: 0.5rem;
+}
+
+.btn {
+  margin: 5px 5px 5px 0;
+  padding: 0.5rem 1rem;
+  background: #121212;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.step-line {
+  padding: 4px 0;
+  font-size: 14px;
+}
+
+.queue-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.queue-item {
+  padding: 5px 10px;
+  background-color: #ddd;
+  border-radius: 5px;
+}
+.controls1{
+    display: flex;
+}
